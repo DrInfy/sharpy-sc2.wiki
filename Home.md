@@ -6,25 +6,27 @@ Planned wiki content, Work in progress
 
 2.1. Roles
 
-2.2. Acts / Build order
+2.2. Acts / Build Order
 
-2.3. Combat / unit micro
+2.3 Unit Cache
 
-2.4. Managers
+2.4. Combat / Unit Micro
 
-2.5. Running games
+2.5. Other Managers
+
+2.5. Running Games
 
 3. Basic Strategies
 
-3.1. Holding worker rushes
+3.1. Holding Worker Rushes
 
-3.2. Protoss basics
+3.2. Protoss Basics
 
-3.3. Zerg basics
+3.3. Zerg Basics
 
-3.4. Terran basics
+3.4. Terran Basics
 
-4. Extending your existing bot with Sharpy
+4. Extending Your Existing Bot With Sharpy
 
 5. Extending Sharpy
 
@@ -34,10 +36,10 @@ Planned wiki content, Work in progress
 
 5.3. Plans
 
-5.4. Unit micro
+5.4. Unit Micro
 
-6. Packaging for ladders
+6. Packaging For Ladders
 
-7. Advanced build order tricks
+7. Advanced Build Order tricks
 
-8. Machine learning with Sharpy
+8. Machine Learning With Sharpy
