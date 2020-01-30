@@ -12,9 +12,9 @@ Drafting plan...
 
 2.4. Terran basics
 
-3. Extending your existing bot with sharpy
+3. Extending your existing bot with Sharpy
 
-4. Extending sharpy
+4. Extending Sharpy
 
 4.1. Managers
 
@@ -23,3 +23,11 @@ Drafting plan...
 4.3. Plans
 
 4.4. Unit micro
+
+5. Running games
+
+6. Packaging for ladders
+
+7. Advanced build order tricks
+
+8. Machine learning with Sharpy
