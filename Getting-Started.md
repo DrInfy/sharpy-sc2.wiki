@@ -131,4 +131,4 @@ Manage where our units gather
 - `Step(RequiredUnitReady(UnitTypeId.GATEWAY, 4), PlanZoneAttack(4))`  
 Attack the enemy once the bot has 4 gateways built
 - `PlanFinishEnemy()`  
-Finish the attack
+Search everywhere for remaining enemy enemy buildings. Only gets activated when `PlanZoneAttack` can't find enemy buildings or bases
