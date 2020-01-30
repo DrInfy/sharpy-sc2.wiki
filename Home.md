@@ -1,6 +1,6 @@
 Planned wiki content, Work in progress
 
-1. [Getting started](./Getting-Started)
+1. [Getting started](./1.-Getting-Started)
 
 2. Basics
 
@@ -26,7 +26,7 @@ Planned wiki content, Work in progress
 
 3.4. Terran Basics
 
-4. Extending Your Existing Bot With Sharpy
+4. [Extending Your Existing Bot With Sharpy](4.-Extending-Your-Existing-Bot-With-Sharpy)
 
 5. Extending Sharpy
 
