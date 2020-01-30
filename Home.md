@@ -4,30 +4,32 @@ Wiki plan...
 
 2. Basics
 
-2.1. Holding worker rushes
+3. Basic Strategies
 
-2.2. Protoss basics
+3.1. Holding worker rushes
 
-2.3. Zerg basics
+3.2. Protoss basics
 
-2.4. Terran basics
+3.3. Zerg basics
 
-3. Extending your existing bot with Sharpy
+3.4. Terran basics
 
-4. Extending Sharpy
+4. Extending your existing bot with Sharpy
 
-4.1. Managers
+5. Extending Sharpy
 
-4.2. Requirements
+5.1. Managers
 
-4.3. Plans
+5.2. Requirements
 
-4.4. Unit micro
+5.3. Plans
 
-5. Running games
+5.4. Unit micro
 
-6. Packaging for ladders
+6. Running games
 
-7. Advanced build order tricks
+7. Packaging for ladders
 
-8. Machine learning with Sharpy
+8. Advanced build order tricks
+
+9. Machine learning with Sharpy
