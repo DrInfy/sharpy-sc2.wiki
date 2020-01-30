@@ -8,3 +8,6 @@ Drafting plan...
 2.4. Terran basics
 3. Extending your existing bot with sharpy
 4. Extending sharpy
+4.1. Managers
+4.2. Requirements
+4.3. Plans
