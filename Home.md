@@ -1,6 +1,6 @@
 Drafting plan...
 
-1. Getting started
+[1. Getting started](/Getting-Started)
 
 2. Basics
 
