@@ -1,4 +1,4 @@
-Wiki plan...
+Planned wiki content
 
 1. [Getting started](./Getting-Started)
 
