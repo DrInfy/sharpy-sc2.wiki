@@ -4,6 +4,14 @@ Wiki plan...
 
 2. Basics
 
+2.1. Roles
+
+2.2. Acts / Build order
+
+2.3. Managers
+
+2.4. Running games
+
 3. Basic Strategies
 
 3.1. Holding worker rushes
@@ -26,10 +34,8 @@ Wiki plan...
 
 5.4. Unit micro
 
-6. Running games
+6. Packaging for ladders
 
-7. Packaging for ladders
+7. Advanced build order tricks
 
-8. Advanced build order tricks
-
-9. Machine learning with Sharpy
+8. Machine learning with Sharpy
