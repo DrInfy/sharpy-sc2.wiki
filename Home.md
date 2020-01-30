@@ -8,9 +8,11 @@ Wiki plan...
 
 2.2. Acts / Build order
 
-2.3. Managers
+2.3. Combat / unit micro
 
-2.4. Running games
+2.4. Managers
+
+2.5. Running games
 
 3. Basic Strategies
 
