@@ -20,7 +20,7 @@ Planned wiki content, Work in progress
 
 3.1. [Holding Worker Rushes](3.1.-Holding-Worker-Rushes)
 
-3.2. Protoss Basics
+3.2. [Protoss Basics](3.2.-Protoss-Basics)
 
 3.3. [Zerg Basics](3.3.-Zerg-Basics)
 
