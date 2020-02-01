@@ -18,7 +18,7 @@ Planned wiki content, Work in progress
 
 3. Basic Strategies
 
-3.1. Holding Worker Rushes
+3.1. [Holding Worker Rushes](3.1.-Holding-Worker-Rushes)
 
 3.2. Protoss Basics
 
