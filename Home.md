@@ -22,7 +22,7 @@ Planned wiki content, Work in progress
 
 3.2. Protoss Basics
 
-3.3. [3.3. Zerg Basics](3.3.-Zerg-Basics)
+3.3. [Zerg Basics](3.3.-Zerg-Basics)
 
 3.4. Terran Basics
 
