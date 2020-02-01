@@ -14,7 +14,7 @@ Planned wiki content, Work in progress
 
 2.5. Other Managers
 
-2.5. Running Games
+2.6. Running Games
 
 3. Basic Strategies
 
