@@ -24,7 +24,7 @@ Planned wiki content, Work in progress
 
 3.3. [Zerg Basics](3.3.-Zerg-Basics)
 
-3.4. Terran Basics
+3.4. [Terran Basics](3.4.-Terran-Basics)
 
 4. [Extending Your Existing Bot With Sharpy](4.-Extending-Your-Existing-Bot-With-Sharpy)
 
