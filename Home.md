@@ -4,7 +4,7 @@ Planned wiki content, Work in progress
 
 2. [Basics](2.-Basics)
 
-2.1. [Roles](2.1.-Roles)Roles
+2.1. [Roles](2.1.-Roles)
 
 2.2. Acts / Build Order
 
