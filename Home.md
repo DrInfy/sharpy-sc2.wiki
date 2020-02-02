@@ -12,7 +12,7 @@ Planned wiki content, Work in progress
 
 2.4. [Combat and Unit Micro](2.4.-Combat-and-Unit-Micro)
 
-2.5. Other Managers
+2.5. [Other Managers](2.5.-Other-Managers)
 
 2.6. Running Games
 
