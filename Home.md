@@ -10,7 +10,7 @@ Planned wiki content, Work in progress
 
 2.3 [Unit Cache](2.3.-Unit-Cache)
 
-2.4. Combat / Unit Micro
+2.4. [Combat and Unit Micro](2.4.-Combat-and-Unit-Micro)
 
 2.5. Other Managers
 
