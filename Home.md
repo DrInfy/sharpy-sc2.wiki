@@ -6,7 +6,7 @@ Planned wiki content, Work in progress
 
 2.1. [Roles](2.1.-Roles)
 
-2.2. Acts / Build Order
+2.2. [Plans and Build Order](2.2.-Plans-and-Build-Order)
 
 2.3 [Unit Cache](2.3.-Unit-Cache)
 
