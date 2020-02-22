@@ -16,7 +16,7 @@ Planned wiki content, Work in progress
 
 2.6. Running Games
 
-3. Basic Strategies
+3. [Basic Strategies](3.-Basic-Strategies)
 
 3.1. [Holding Worker Rushes](3.1.-Holding-Worker-Rushes)
 
