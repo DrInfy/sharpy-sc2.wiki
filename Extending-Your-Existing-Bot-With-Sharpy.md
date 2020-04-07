@@ -1,5 +1,3 @@
-# Extending Your Existing Bot With Sharpy
-
 If you have an existing bot, but want to take advantage of some features in sharpy-sc2, you can convert your bot to sharpy somewhat easily.
 
 Let's consider this following AwesomeBot
