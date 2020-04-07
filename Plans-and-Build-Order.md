@@ -26,15 +26,15 @@ Step combines multiple plans in order to make the plan a conditional one: `requi
 SequentialList([
     # Weapons
     Step(None,
-         ActTech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL1, UnitTypeId.FORGE)),
+         ActTech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL1)),
     Step(None,
-         ActTech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL2, UnitTypeId.FORGE),
+         ActTech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL2),
          skip_until=RequiredAll(
                   [RequiredUnitReady(UnitTypeId.TWILIGHTCOUNCIL, 1),
                    RequiredTechReady(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL1, 1)
                ])),
     Step(None,
-         ActTech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL3, UnitTypeId.FORGE),
+         ActTech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL3),
          skip_until=RequiredAll(
                   [RequiredUnitReady(UnitTypeId.TWILIGHTCOUNCIL, 1),
                    RequiredTechReady(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL2, 1)
@@ -42,7 +42,7 @@ SequentialList([
     
     # Armor
     Step(RequiredUnitReady(UnitTypeId.FORGE, 1),
-         ActTech(UpgradeId.PROTOSSGROUNDARMORSLEVEL1, UnitTypeId.FORGE)),
+         ActTech(UpgradeId.PROTOSSGROUNDARMORSLEVEL1)),
 ])
 ```
 
