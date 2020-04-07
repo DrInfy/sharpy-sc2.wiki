@@ -2,7 +2,6 @@
 
 ### Main Concepts
 
-* [Roles](Roles)
 * [Plans and Build Order](Plans-and-Build-Order)
 * [Unit Cache](Unit-Cache)
 * [Combat and Unit Micro](Combat-and-Unit-Micro)
