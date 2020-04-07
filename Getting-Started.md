@@ -1,8 +1,6 @@
-# Getting started...
+Refer to the [dummy bots](https://github.com/DrInfy/sharpy-sc2/tree/develop/dummies) for examples on how to do things.
 
-Refer to the [dummy bots](../dummies/) for examples on how to do things.
-
-Specifically [macro_stalkers.py](../dummies/protoss/macro_stalkers.py) is a good start.
+Specifically [macro_stalkers.py](https://github.com/DrInfy/sharpy-sc2/blob/develop/dummies/protoss/macro_stalkers.py) is a good start.
 
 ## `create_plan`
 The `create_plan` method is where you define what actions you want your bot to take throughout the game. Here you return a `BuildOrder` containing said actions.
@@ -37,7 +35,7 @@ Step 1, 2 and 3 are all executed in the order they are listed - one after the ot
 
 
 
-Using the [macro_stalkers.py](../dummies/protoss/macro_stalkers.py) dummy bot as an example, we see the following:
+Using the [macro_stalkers.py](https://github.com/DrInfy/sharpy-sc2/blob/develop/dummies/protoss/macro_stalkers.py) dummy bot as an example, we see the following:
 ```python
     async def create_plan(self) -> BuildOrder:
         return BuildOrder([
