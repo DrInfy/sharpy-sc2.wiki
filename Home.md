@@ -6,7 +6,6 @@ Sharpy is a framework that is designed for fast Starcraft 2 bot prototyping. It 
 
 ### Main Concepts
 
-* [Basics](Basics)
 * [Roles](Roles)
 * [Plans and Build Order](Plans-and-Build-Order)
 * [Unit Cache](Unit-Cache)
