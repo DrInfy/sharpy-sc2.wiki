@@ -9,3 +9,5 @@ Use following to get full list of arguments and list of bots and maps with
 ```
 python run_custom.py -h
 ```
+
+Ladderbots can be added to "./Bots" Folder, with each ladder bot having their own folder named after the bot. Ladderbot names in run_custom are case sensitive.
