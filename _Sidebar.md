@@ -6,7 +6,7 @@
 * [Unit Cache](Unit-Cache)
 * [Combat and Unit Micro](Combat-and-Unit-Micro)
 * [Other Managers](Other-Managers)
-* Running Games
+* [Running Games](Running-Games)
 
 ### Strategies
 
