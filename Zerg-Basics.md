@@ -45,3 +45,39 @@ ActTech(UpgradeId.RESEARCH_MUSCULARAUGMENTS)
 ActTech(UpgradeId.CHITINOUSPLATING)  # Ultralisk armor
 ActTech(UpgradeId.ANABOLICSYNTHESIS)  # Ultralisk speed
 ```
+
+## Extractor Trick (at 14 supply)
+
+```py
+extractor_trick = SequentialList(
+    [
+        Step(
+            RequiredSupply(14),
+            StepBuildGas(1),
+            skip=RequiredUnitExists(
+                UnitTypeId.EXTRACTOR, include_killed=True, include_pending=True
+            ),
+        ),
+        Step(
+            RequiredUnitExists(
+                UnitTypeId.EXTRACTOR,
+                1,
+                include_pending=True,
+                include_not_ready=True,
+            ),
+            ZergUnit(UnitTypeId.DRONE, to_count=14),
+        ),
+        # SequentialList will take care of making sure the drone was made
+        Step(
+            RequiredUnitExists(UnitTypeId.EXTRACTOR),
+            CancelBuilding(UnitTypeId.EXTRACTOR, to_count=0),
+            skip=RequiredUnitExists(
+                UnitTypeId.EXTRACTOR,
+                1,
+                include_killed=True,
+                include_not_ready=False,
+            ),
+        ),
+    ]
+)
+```
