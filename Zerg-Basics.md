@@ -81,3 +81,24 @@ extractor_trick = SequentialList(
     ]
 )
 ```
+
+Example usage:
+
+```py
+opening = SequentialList(
+    [
+        Step(None, ZergUnit(UnitTypeId.DRONE, to_count=14, only_once=True)),
+        Step(
+            RequiredSupply(14),
+            extractor_trick,
+            skip=RequiredUnitExists(
+                UnitTypeId.EXTRACTOR,
+                1,
+                include_killed=True,
+                include_not_ready=False,
+            ),
+        ),
+        ActExpand(2),
+    ]
+)
+```
