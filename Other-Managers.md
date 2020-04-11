@@ -50,7 +50,7 @@ Functions to make chatting easier during the game. Easy usage is to use a key an
 await self.knowledge.chat_manager.chat_taunt_once("key", lambda: "my chat message")
 ```
 
-### previous_units_manager,
+### previous_units_manager
 Keeps track of units in previous frame. Needed by other managers.
 
 ### data_manager
