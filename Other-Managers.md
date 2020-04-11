@@ -30,7 +30,10 @@ Keeps track of our income and attempts to estimate enemy income.
 Handles roles
 
 ### build_detector
-Attempts to guess enemy build.
+Attempts to guess enemy build. If your bot detects a build, you can use step with a condition to formulate a counter.
+```py
+Step(lambda k: k.build_detector.rush_build == EnemyRushBuild.RoachRush, YOUR_COUNTER_HERE)
+```
 
 ### enemy_army_predicter
 Attempts to guess what units enemy might have, based on what they have now and how much income they have.
