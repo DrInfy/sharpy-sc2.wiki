@@ -45,7 +45,10 @@ Analyzes the state of game and tries to guess which side has advantage.
 Combat management and micro.
 
 ### chat_manager
-Functions to make chatting easier during the game.
+Functions to make chatting easier during the game. Easy usage is to use a key and use a function or lambda to generate text message
+```py
+await self.knowledge.chat_manager.chat_taunt_once("key", lambda: "my chat message")
+```
 
 ### previous_units_manager,
 Keeps track of units in previous frame. Needed by other managers.
