@@ -51,7 +51,9 @@ Functions to make chatting easier during the game.
 Keeps track of units in previous frame. Needed by other managers.
 
 ### data_manager
-Allows writing data in order to optimize strategies in future games.
-
+Allows writing data in order to optimize strategies in future games. You can announce your build to `data_manager` to have it automatically record your results
+```py
+self.knowledge.data_manager.set_build(build_name)
+```
 ### memory_manager
 Remembers the last known enemy positions.
