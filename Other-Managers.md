@@ -32,7 +32,7 @@ Handles roles
 ### build_detector
 Attempts to guess enemy build. If your bot detects a build, you can use step with a condition to formulate a counter.
 ```py
-Step(lambda k: k.build_detector.rush_build == EnemyRushBuild.RoachRush, YOUR_COUNTER_HERE)
+Step(lambda k: k.build_detector.rush_build == EnemyRushBuild.RoachRush, your_counter_here)
 ```
 
 ### enemy_army_predicter
