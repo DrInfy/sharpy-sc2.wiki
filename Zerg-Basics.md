@@ -2,7 +2,7 @@
 
 [Zerg specific tactics](../tree/master/sharpy/plans/tactics/zerg)
 
-Use `ZergUnit` to produce all new units and it will also morph units automatically if the desired unit is a unit that should be morphed. It is recommended to used `ZergUnit for all units for zerg, but `MorphRavager` morphs Roaches to Ravagers and other morph classes are also available.
+Use `ZergUnit` to produce all new units and it will also morph units automatically if the desired unit is a unit that should be morphed. It is recommended to use `ZergUnit` for all units for zerg, but `MorphRavager` morphs Roaches to Ravagers and other morph classes are also available.
 
 `SpreadCreep` for a simple creep spread, requires enough queens for them to have energy 
 
