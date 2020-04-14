@@ -39,8 +39,8 @@ ActTech(UpgradeId.ZERGMELEEWEAPONSLEVEL2)
 ActTech(UpgradeId.ZERGMELEEWEAPONSLEVEL3)
 
 # Hydralisk upgrades
-ActTech(UpgradeId.RESEARCH_GROOVEDSPINES,
-ActTech(UpgradeId.RESEARCH_MUSCULARAUGMENTS)
+ActTech(UpgradeId.EVOLVEGROOVEDSPINES,
+ActTech(UpgradeId.EVOLVEMUSCULARAUGMENTS)
 
 ActTech(UpgradeId.CHITINOUSPLATING)  # Ultralisk armor
 ActTech(UpgradeId.ANABOLICSYNTHESIS)  # Ultralisk speed
