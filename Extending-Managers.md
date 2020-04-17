@@ -41,6 +41,38 @@ class MyBot(KnowledgeBot):
 ```
 
 # New managers
+`configure_managers` can return a list of managers that are added to `Knowledge` to be updated each frame.
 ```py
+class LarvaManager(ManagerBase):
+    def __init__(self):
+        super().__init__()
+        self._larva = 0
 
+    @property
+    def larva_count(self):
+        return self._larva
+
+    async def update(self):
+        # This is being run each frame
+        self._larva = len(self.cache.own(UnitTypeId.LARVA))
+
+    async def post_update(self):
+        # This manager doesn't need to do anything at the end of the frame.
+        pass
+
+class MyBot(KnowledgeBot):
+    larva_manager: LarvaManager
+
+    def configure_managers(self) -> Optional[List[ManagerBase]]:
+        # Python would allow saving the manager to knowledge, but there'd be no typing help for that
+        # Thus we're saving the new larva manager to MyBot instead
+        self.larva_manager = LarvaManager()
+        return [LarvaManager()]
+
+    async def create_plan(self) -> BuildOrder:
+        return BuildOrder(
+            # ...
+            MyLarvaAct(self.larva_manager)  # In order to not get typing warning, we'll pass the larva manager to new act
+            # ...
+        )
 ```
