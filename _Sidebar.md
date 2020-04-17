@@ -21,7 +21,7 @@
 * Packaging For Ladders
 * [Extending Your Existing Bot With Sharpy](Extending-Your-Existing-Bot-With-Sharpy)
 * Extending Sharpy
-    * Managers
+    * [Managers](Extending-Managers)
     * Requirements
     * Plans
     * Unit Micro
