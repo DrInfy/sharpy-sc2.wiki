@@ -17,6 +17,25 @@ class MyDataManager(DataManager):
 
         return available_builds[randint(0, len(available_builds) - 1)]
 
+class MyBot(KnowledgeBot):
+
+    def configure_managers(self) -> Optional[List[ManagerBase]]:
+        self.knowledge.data_manager = MyDataManager()
+        return None
+
+    async def create_plan(self) -> BuildOrder:
+        builds = ["timing", "macro", "rush"]
+        selected_build = self.knowledge.data_manager.select_build(builds)
+        self.knowledge.data_manager.set_build(selected_build)
+        return self.create_build(selected_build)
+    
+    def create_build(self, selected_build: str) -> BuildOrder:
+        if selected_build == "timing":
+            return  # ...
+        if selected_build == "macro":
+            return  # ...
+        if selected_build == "rush":
+            return  # ...
 ```
 
 # New managers
