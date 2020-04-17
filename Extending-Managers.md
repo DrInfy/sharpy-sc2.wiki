@@ -4,7 +4,7 @@ In order to customize managers, override `configure_managers` method in `Knowled
 Following example makes simple implementation for build selection in data manager.
 ```py
 class MyDataManager(DataManager):
-    """ Simple replacement to data manager"""
+    """ Simple replacement to data manager """
     def select_build(self, available_builds: List[str]) -> str:
         """ Selects last build if it won and another if it didn't win. """
         if len(available_builds) == 1:
