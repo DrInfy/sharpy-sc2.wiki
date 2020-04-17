@@ -2,7 +2,7 @@
 
 [Terran specific tactics](../tree/master/sharpy/plans/tactics/terran)
 
-Common upgrades
+## Common upgrades
 ```py
 ActTech(UpgradeId.HIGHCAPACITYBARRELS)  # Infernal Pre-Igniter
 ActTech(UpgradeId.CYCLONELOCKONDAMAGEUPGRADE)  # Mag-Field Accelerator
