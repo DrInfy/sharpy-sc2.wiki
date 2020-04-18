@@ -24,12 +24,14 @@ class MyBot(KnowledgeBot):
 
     def configure_managers(self) -> Optional[List[ManagerBase]]:
         self.data_manager = MyDataManager()  # This is to get proper typing
-        self.knowledge.data_manager = self.data_manager  # Replace default data manager with our extended one
+        # Replace default data manager with our extended one
+        self.knowledge.data_manager = self.data_manager
         return None  # Do not add overriding managers to additional managers
 
     async def create_plan(self) -> BuildOrder:
         builds = ["timing", "macro", "rush"]  # Our build selection
-        # We could use also use self.knowledge.data_manager, but that would result in typing warnings
+        # We could use also use self.knowledge.data_manager, 
+        # but that would result in typing warnings
         selected_build = self.data_manager.select_build(builds)
         self.knowledge.data_manager.set_build(selected_build)
         return self.create_build(selected_build)
