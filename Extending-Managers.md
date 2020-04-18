@@ -20,7 +20,7 @@ class MyDataManager(DataManager):
         return available_builds[randint(0, len(available_builds) - 1)]
 
 class MyBot(KnowledgeBot):
-    data_manager = MyDataManager
+    data_manager: MyDataManager
 
     def configure_managers(self) -> Optional[List[ManagerBase]]:
         self.data_manager = MyDataManager()  # This is to get proper typing
