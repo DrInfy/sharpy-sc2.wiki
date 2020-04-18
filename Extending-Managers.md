@@ -1,7 +1,7 @@
 In order to customize managers, override `configure_managers` method in `KnowledgeBot`.
 
 # Replacing managers
-Following example makes simple implementation for build selection in data manager.
+Following example makes simple implementation for build selection in custom data manager.
 ```py
 class MyDataManager(DataManager):
     """ Simple replacement to data manager """
