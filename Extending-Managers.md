@@ -70,8 +70,11 @@ class MyBot(KnowledgeBot):
     larva_manager: LarvaManager
 
     def configure_managers(self) -> Optional[List[ManagerBase]]:
-        # Python would allow saving the manager to knowledge, but there'd be no typing help for that
-        # Thus we're saving the new larva manager to MyBot instead
+        """
+        Python would allow saving the manager to knowledge, 
+        but there'd be no typing help for that.
+        Thus we're saving the new larva manager to MyBot instead.
+        """
         self.larva_manager = LarvaManager()
         return [LarvaManager()]
 
