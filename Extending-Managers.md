@@ -76,7 +76,8 @@ class MyBot(KnowledgeBot):
     async def create_plan(self) -> BuildOrder:
         return BuildOrder(
             # ...
-            MyLarvaAct(self.larva_manager)  # In order to not get typing warning, we'll pass the larva manager to new act
+            # In order to not get typing warning, we'll pass the larva manager to new act
+            MyLarvaAct(self.larva_manager)
             # ...
         )
 ```
