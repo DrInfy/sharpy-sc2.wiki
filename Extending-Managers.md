@@ -25,7 +25,7 @@ class MyBot(KnowledgeBot):
     def configure_managers(self) -> Optional[List[ManagerBase]]:
         self.data_manager = MyDataManager()  # This is to get proper typing
         self.knowledge.data_manager = self.data_manager  # Replace default data manager with our extended one
-        return None
+        return None  # Do not add overriding managers to additional managers
 
     async def create_plan(self) -> BuildOrder:
         builds = ["timing", "macro", "rush"]  # Our build selection
