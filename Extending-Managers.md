@@ -20,13 +20,17 @@ class MyDataManager(DataManager):
         return available_builds[randint(0, len(available_builds) - 1)]
 
 class MyBot(KnowledgeBot):
+    data_manager = MyDataManager
+
     def configure_managers(self) -> Optional[List[ManagerBase]]:
-        self.knowledge.data_manager = MyDataManager()  # Replace default data manager with our extended one
+        self.data_manager = MyDataManager()  # This is to get proper typing
+        self.knowledge.data_manager = self.data_manager  # Replace default data manager with our extended one
         return None
 
     async def create_plan(self) -> BuildOrder:
         builds = ["timing", "macro", "rush"]  # Our build selection
-        selected_build = self.knowledge.data_manager.select_build(builds)
+        # We could use also use self.knowledge.data_manager, but that would result in typing warnings
+        selected_build = self.data_manager.select_build(builds)
         self.knowledge.data_manager.set_build(selected_build)
         return self.create_build(selected_build)
     
