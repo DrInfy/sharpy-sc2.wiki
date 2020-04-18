@@ -55,7 +55,7 @@ class LarvaManager(ManagerBase):
         self._larva = 0
 
     @property
-    def larva_count(self):
+    def larva_count(self) -> int:
         return self._larva
 
     async def update(self):
