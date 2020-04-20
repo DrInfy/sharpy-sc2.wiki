@@ -29,29 +29,37 @@ class BuildSelector(ManagerBase):
         if self.response == "lings" and self.cache.own(UnitTypeId.ZERGLING).amount > 20:
             # There's enough zerglings, let's start making roaches.
             self.response = "roaches"
-        elif self.response != "hydras" and self.knowledge.game_analyzer.enemy_power.air_presence > 10:
+        elif (self.response != "hydras" 
+                and self.knowledge.game_analyzer.enemy_power.air_presence > 10):
             # Simple condition for when enemy has air based army
             self.response = "hydras"
             
             
 class MyBot(KnowledgeBot):
     def __init__(self, build_name: str = "default"):
-        """ bringing build_name as parameter allows the bot to be initialized with 'mybot.lings' for testing """
+        """ 
+        bringing build_name as optional parameter allows the bot to be initialized with 
+        'mybot.lings' for testing 
+        """
         super().__init__("MyBot")
         self.build_name = build_name  # do not use "build" as name in bot.
         self.build_selector = BuildSelector("lings")
-	
-	def configure_managers(self) -> Optional[List[ManagerBase]]:
+    
+    def configure_managers(self) -> Optional[List[ManagerBase]]:
         return [self.build_selector]
-		
+        
     async def create_plan(self) -> BuildOrder:
         builds = []
         for key, build_order_call in early_builds:
-            builds.append(Step(None, build_order_call(), skip_until=lambda k, key=key: self.build_selector.response == key))
+            builds.append(
+                Step(None, build_order_call(), 
+                    skip_until=lambda k, key=key: self.build_selector.response == key
+                )
+            )
         
         return BuildOrder(builds, 
             [
                 # Add tactics here
             ]
-              
+                                     
 ```
