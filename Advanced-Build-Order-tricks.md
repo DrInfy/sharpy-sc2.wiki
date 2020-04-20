@@ -33,7 +33,10 @@ class BuildSelector(ManagerBase):
                 and self.knowledge.game_analyzer.enemy_power.air_presence > 10):
             # Simple condition for when enemy has air based army
             self.response = "hydras"
-            
+
+    async def update(self):            
+        pass
+
             
 class MyBot(KnowledgeBot):
     def __init__(self, build_name: str = "default"):
