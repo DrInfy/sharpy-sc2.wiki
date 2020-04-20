@@ -1,0 +1,54 @@
+# Selecting builds on the fly
+Sharpy requires you to define the `BuildOrder` at the `create_plan` at the start of the game.
+
+Let's assume we have some builds for a bot.
+```py
+builds: Dict[str, Callable[[], BuildOrder]] = {
+	"lings": lambda: LingBuild(),
+	"roaches": lambda: RoachBuild(),
+	"hydras": lambda: HydraBuild()
+}
+
+
+class BuildSelector(ManagerBase):
+	def __init__(self, build_name: str):
+		self.dynamic = build_name == "default"
+		if self.dynamic:
+			assert build_name in builds.keys()
+			self.response = build_name
+		else:
+			self.response = "lings"
+        
+        super().__init__()
+
+	async def update(self):
+		if not self.dynamic:
+			# Do not change build, because we are in testing mode
+			return
+			
+		if self.response == "lings" and self.cache.own(UnitTypeId.ZERGLING).amount > 20:
+			# There's enough zerglings, let's start making roaches.
+			self.response = "roaches"
+		elif self.response != "hydras" and self.knowledge.game_analyzer.enemy_power.air_presence > 10:
+			# Simple condition for when enemy has air based army
+			self.response = "hydras"
+			
+			
+class MyBot(KnowledgeBot):
+	def __init__(self, build_name: str = "default"):
+		""" bringing build_name as parameter allows the bot to be initialized with 'mybot.lings' for testing """
+        super().__init__("MyBot")
+		self.build_name = build_name  # do not use "build" as name in bot.
+		self.build_selector = "lings"
+		
+	async def create_plan(self) -> BuildOrder:
+		builds = []
+		for key, build_order_call in early_builds:
+			builds.append(Step(None, build_order_call(), skip_until=lambda k, key=key: self.build_selector.response == key))
+		
+		return BuildOrder(builds, 
+			[
+				# Add tactics here
+			]
+			
+```
