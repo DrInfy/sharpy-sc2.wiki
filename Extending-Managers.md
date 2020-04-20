@@ -21,8 +21,10 @@ class MyDataManager(DataManager):
 
 class MyBot(KnowledgeBot):
     data_manager: MyDataManager
+
     def __init__(self):
         super().__init__("MyBot")
+
     def configure_managers(self) -> Optional[List[ManagerBase]]:
         self.data_manager = MyDataManager()  # This is to get proper typing
         # Replace default data manager with our extended one
