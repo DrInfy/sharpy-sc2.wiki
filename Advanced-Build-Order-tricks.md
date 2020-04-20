@@ -34,7 +34,7 @@ class BuildSelector(ManagerBase):
             # Simple condition for when enemy has air based army
             self.response = "hydras"
 
-    async def update(self):            
+    async def post_update(self):            
         pass
 
             
