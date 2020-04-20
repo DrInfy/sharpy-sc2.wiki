@@ -39,8 +39,11 @@ class MyBot(KnowledgeBot):
         """ bringing build_name as parameter allows the bot to be initialized with 'mybot.lings' for testing """
         super().__init__("MyBot")
         self.build_name = build_name  # do not use "build" as name in bot.
-        self.build_selector = "lings"
-        
+        self.build_selector = BuildSelector("lings")
+	
+	def configure_managers(self) -> Optional[List[ManagerBase]]:
+        return [self.build_selector]
+		
     async def create_plan(self) -> BuildOrder:
         builds = []
         for key, build_order_call in early_builds:
@@ -50,5 +53,5 @@ class MyBot(KnowledgeBot):
             [
                 # Add tactics here
             ]
-            
+              
 ```
