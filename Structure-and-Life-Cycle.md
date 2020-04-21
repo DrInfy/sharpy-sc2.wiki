@@ -1,1 +1,1 @@
-![life cycle](../blob/develop/docs/life-cycle.png)
+![life cycle](https://github.com/DrInfy/sharpy-sc2/blob/develop/docs/life-cycle.png)
