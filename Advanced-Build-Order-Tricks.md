@@ -7,15 +7,16 @@ mybot_vs_protoss = cheese
 mybot_vs_terran = macro
 mybot_vs_random = macro cheese
 ```
+You can read them in your code with
 ```py
 if self.knowledge.enemy_race == Race.Zerg:
-    key = "builds.edge_zerg"
+    key = "builds.mybot_vs_zerg "
 elif self.knowledge.enemy_race == Race.Terran:
-    key = "builds.edge_terran"
+    key = "builds.mybot_vs_terran "
 elif self.knowledge.enemy_race == Race.Protoss:
-    key = "builds.edge_protoss"
+    key = "builds.mybot_vs_protoss"
 else:
-    key = "builds.edge_random"
+    key = "builds.mybot_vs_random "
 
 build_keys = self.knowledge.get_str_setting(key).split(" ")
 ```
