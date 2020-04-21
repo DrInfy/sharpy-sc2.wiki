@@ -1,1 +1,1 @@
-![life cycle](blob/develop/docs/life-cycle.png)
+![life cycle](../blob/develop/docs/life-cycle.png)
