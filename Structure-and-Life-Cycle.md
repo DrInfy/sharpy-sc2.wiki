@@ -1,0 +1,1 @@
+![life cycle](sharpy-sc2/blob/develop/docs/life-cycle.png)
