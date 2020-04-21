@@ -1,4 +1,4 @@
-# Enabling / Disabling Builds in settings
+## Enabling / Disabling Builds in settings
 You can store your allowed builds in `settings.ini` by adding a `[builds]` section.
 ```
 [builds]
@@ -20,7 +20,7 @@ else:
 
 build_keys = self.knowledge.get_str_setting(key).split(" ")
 ```
-# Selecting builds on the fly
+## Selecting builds on the fly
 Sharpy requires you to define the `BuildOrder` at the `create_plan` at the start of the game.
 
 Let's assume we have some builds for a bot.
