@@ -1,3 +1,24 @@
+# Enabling / Disabling Builds in settings
+You can store your allowed builds in `settings.ini` by adding a `[builds]` section.
+```
+[builds]
+mybot_vs_zerg = macro cheese
+mybot_vs_protoss = cheese
+mybot_vs_terran = macro
+mybot_vs_random = macro cheese
+```
+```py
+if self.knowledge.enemy_race == Race.Zerg:
+    key = "builds.edge_zerg"
+elif self.knowledge.enemy_race == Race.Terran:
+    key = "builds.edge_terran"
+elif self.knowledge.enemy_race == Race.Protoss:
+    key = "builds.edge_protoss"
+else:
+    key = "builds.edge_random"
+
+build_keys = self.knowledge.get_str_setting(key).split(" ")
+```
 # Selecting builds on the fly
 Sharpy requires you to define the `BuildOrder` at the `create_plan` at the start of the game.
 
