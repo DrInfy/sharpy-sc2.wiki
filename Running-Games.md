@@ -56,3 +56,13 @@ Similar to Human vs. Bot, but -p2 may be an in-game AI.
 ```
 py run_custom.py -p1 human.terran -p2 ai.zerg.veryhard --map AcolyteLE 
 ```
+
+# Batch running and result analysis
+In order to run multiple games, you can create a python script for that.
+```py
+for n in range(1,100):
+    process.call("python run_custom.py -p1 mybot")
+```
+This would run "mybot" against random opponents in random maps for 100 games in Windows.
+
+You can use [Sharpy log parser](https://github.com/DrInfy/sharpy-log-parser) to parse results from game log files.
