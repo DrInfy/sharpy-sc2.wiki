@@ -61,7 +61,7 @@ py run_custom.py -p1 human.terran -p2 ai.zerg.veryhard --map AcolyteLE
 In order to run multiple games, you can create a python script for that.
 ```py
 for n in range(1,100):
-    process.call("python run_custom.py -p1 mybot")
+    process.call("python run_custom.py -p1 mybot".split(" "))
 ```
 This would run "mybot" against random opponents in random maps for 100 games in Windows.
 
