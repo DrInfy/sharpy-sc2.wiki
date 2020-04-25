@@ -68,24 +68,32 @@ class LarvaManager(ManagerBase):
     async def post_update(self):
         # This manager doesn't need to do anything at the end of the frame.
         pass
-
+        
 class MyBot(KnowledgeBot):
     larva_manager: LarvaManager
 
     def configure_managers(self) -> Optional[List[ManagerBase]]:
         """
-        Python would allow saving the manager to knowledge, 
-        but there'd be no typing help for that.
-        Thus we're saving the new larva manager to MyBot instead.
+        returned list of managers are automatically registered as additional managers
         """
-        self.larva_manager = LarvaManager()
         return [LarvaManager()]
 
     async def create_plan(self) -> BuildOrder:
         return BuildOrder(
             # ...
             # In order to not get typing warning, we'll pass the larva manager to new act
-            MyLarvaAct(self.larva_manager)
+            MyLarvaAct()
             # ...
         )
+
+class MyLarvaAct(ActBase):
+    larva_manager: LarvaManager
+    async def start(self, knowledge: "Knowledge")
+        await super().start(knowledge)
+        # Managers can be requested by their type during start phase
+        self.larva_manager = knowledge.get_manager(LarvaManager)
+    
+    async def execute(self) -> bool:
+        # TODO: Do something with self.larva_manager
+        pass
 ```
