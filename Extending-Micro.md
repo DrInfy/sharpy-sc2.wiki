@@ -9,7 +9,8 @@ class MyLingBot(KnowledgeBot):
         super().__init__("My Ling Bot")
 
     def configure_managers(self) -> Optional[List[ManagerBase]]:
-        self.knowledge.combat_manager.default_rules.unit_micros[UnitTypeId.ZERGLING] = MyLingMicro()
+        rules = self.knowledge.combat_manager.default_rules
+        rules.unit_micros[UnitTypeId.ZERGLING] = MyLingMicro()
         return None  # No new managers
 
     async def create_plan(self) -> BuildOrder:
