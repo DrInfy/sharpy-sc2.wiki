@@ -26,7 +26,7 @@ Roles are defined in [UnitTask](../blob/master/sharpy/managers/roles/unit_task.p
     * Not a real unit.
 
 ## Combat
-
+![combat micro phases](https://github.com/DrInfy/sharpy-sc2/blob/develop/docs/combat-micro-phases.png)
 Before assigning units to combat, you should set their role to what your bot is trying to do with them.
 
 ```py
