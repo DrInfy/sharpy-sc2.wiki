@@ -55,7 +55,10 @@ Default micro helper methods are implemented in `DefaultMicroMethods`. In order 
 
 ```py
 def focus_fire(
-        step: MicroStep, unit: Unit, current_command: Action, prio: Optional[Dict[UnitTypeId, int]]
+        step: MicroStep, 
+        unit: Unit, 
+        current_command: Action, 
+        prio: Optional[Dict[UnitTypeId, int]]
     ) -> Action:
     enemies = step.cache.enemy_in_range(unit.position, lookup)
     best_distance = 0
