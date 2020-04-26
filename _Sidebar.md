@@ -25,6 +25,6 @@
     * [Managers](Extending-Managers)
     * Requirements
     * Plans
-    * Unit Micro
+    * [Micro](Extending-Micro)
 * [Advanced Build Order tricks](Advanced-Build-Order-tricks)
 * Machine Learning With Sharpy
