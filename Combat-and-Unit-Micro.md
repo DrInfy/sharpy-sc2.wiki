@@ -1,5 +1,6 @@
 ## Combat Micro
 `GroupCombatManager` handles how units micro during combat. Combat micro is managed in the following 5 phases:
+
 ![combat micro phases](https://github.com/DrInfy/sharpy-sc2/blob/develop/docs/combat-micro-phases.png)
 
 Before assigning units to combat, you should set their role to what your bot is trying to do with them.
