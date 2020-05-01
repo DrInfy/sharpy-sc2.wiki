@@ -5,17 +5,17 @@ Plans are formulated into an actual build order or "overall plan" by combining t
 ## BuildOrder
 `BuildOrder` will run its plans in order, but it will progress to the next plan, regardless of whether the previous one has completed or not. Let's consider the following build:
 ```py
-BuildOrder([
+BuildOrder(
     ProtossUnit(UnitTypeId.IMMORTAL, priority=True)
     ProtossUnit(UnitTypeId.ZEALOT)
-])
+)
 ```
 It's defined here that we want infinite amount of both immortals and zealots. Because immortal production has `priority` flag and it is before zealot production, it will reserve resources for next immortal when robotics facility is available for production. Thus zealots would only be produced when the bot has 375 minerals (275 + 100) or when all robotics facilities are busy and the bot has 100 minerals.
 
 ## SequentialList
 `SequentialList` will only progress to next plan after the previous plan has been completed.
 ```py
-SequentialList([PlanZoneAttack(), PlanFinishEnemy()])
+SequentialList(PlanZoneAttack(), PlanFinishEnemy())
 ```
 Because `PlanZoneAttack` is a blocking plan, `PlanFinishEnemy` will only run when `PlanZoneAttack` returns `True` from its `execute`.
  
@@ -23,26 +23,26 @@ Because `PlanZoneAttack` is a blocking plan, `PlanFinishEnemy` will only run whe
 Step combines multiple plans in order to make the plan a conditional one: `requirement`, `action`, `skip` and `skip_until`.
 
 ```py
-SequentialList([
+SequentialList(
     # Weapons
     Step(None,
-         ActTech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL1)),
+         Tech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL1)),
     Step(None,
-         ActTech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL2),
-         skip_until=RequiredAll(
-                  [RequiredUnitReady(UnitTypeId.TWILIGHTCOUNCIL, 1),
-                   RequiredTechReady(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL1, 1)
-               ])),
+         Tech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL2),
+         skip_until=All(
+                  UnitReady(UnitTypeId.TWILIGHTCOUNCIL, 1),
+                  TechReady(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL1, 1)
+               )),
     Step(None,
-         ActTech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL3),
-         skip_until=RequiredAll(
-                  [RequiredUnitReady(UnitTypeId.TWILIGHTCOUNCIL, 1),
-                   RequiredTechReady(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL2, 1)
-               ])),
+         Tech(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL3),
+         skip_until=All(
+                  UnitReady(UnitTypeId.TWILIGHTCOUNCIL, 1),
+                  TechReady(UpgradeId.PROTOSSGROUNDWEAPONSLEVEL2, 1)
+               )),
     
     # Armor
-    Step(RequiredUnitReady(UnitTypeId.FORGE, 1),
-         ActTech(UpgradeId.PROTOSSGROUNDARMORSLEVEL1)),
+    Step(UnitReady(UnitTypeId.FORGE, 1),
+         Tech(UpgradeId.PROTOSSGROUNDARMORSLEVEL1)),
 ])
 ```
 
