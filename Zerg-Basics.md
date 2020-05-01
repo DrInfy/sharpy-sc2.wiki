@@ -22,28 +22,28 @@ plan = BuildOrder([
 ## Common Upgrades
 
 ```py
-ActTech(UpgradeId.ZERGLINGMOVEMENTSPEED)  # Zergling speed
-ActTech(UpgradeId.ZERGLINGATTACKSPEED)  # Zergling attack speed
-ActTech(UpgradeId.GLIALRECONSTITUTION)  # Roach speed
+Tech(UpgradeId.ZERGLINGMOVEMENTSPEED)  # Zergling speed
+Tech(UpgradeId.ZERGLINGATTACKSPEED)  # Zergling attack speed
+Tech(UpgradeId.GLIALRECONSTITUTION)  # Roach speed
 
-ActTech(UpgradeId.ZERGMISSILEWEAPONSLEVEL1)
-ActTech(UpgradeId.ZERGMISSILEWEAPONSLEVEL2)
-ActTech(UpgradeId.ZERGMISSILEWEAPONSLEVEL3)
+Tech(UpgradeId.ZERGMISSILEWEAPONSLEVEL1)
+Tech(UpgradeId.ZERGMISSILEWEAPONSLEVEL2)
+Tech(UpgradeId.ZERGMISSILEWEAPONSLEVEL3)
 
-ActTech(UpgradeId.ZERGGROUNDARMORSLEVEL1)
-ActTech(UpgradeId.ZERGGROUNDARMORSLEVEL2)
-ActTech(UpgradeId.ZERGGROUNDARMORSLEVEL3)
+Tech(UpgradeId.ZERGGROUNDARMORSLEVEL1)
+Tech(UpgradeId.ZERGGROUNDARMORSLEVEL2)
+Tech(UpgradeId.ZERGGROUNDARMORSLEVEL3)
 
-ActTech(UpgradeId.ZERGMELEEWEAPONSLEVEL1)
-ActTech(UpgradeId.ZERGMELEEWEAPONSLEVEL2)
-ActTech(UpgradeId.ZERGMELEEWEAPONSLEVEL3)
+Tech(UpgradeId.ZERGMELEEWEAPONSLEVEL1)
+Tech(UpgradeId.ZERGMELEEWEAPONSLEVEL2)
+Tech(UpgradeId.ZERGMELEEWEAPONSLEVEL3)
 
 # Hydralisk upgrades
-ActTech(UpgradeId.EVOLVEGROOVEDSPINES)  # Hydralisk range
-ActTech(UpgradeId.EVOLVEMUSCULARAUGMENTS)  # Hydralisk speed
+Tech(UpgradeId.EVOLVEGROOVEDSPINES)  # Hydralisk range
+Tech(UpgradeId.EVOLVEMUSCULARAUGMENTS)  # Hydralisk speed
 
-ActTech(UpgradeId.CHITINOUSPLATING)  # Ultralisk armor
-ActTech(UpgradeId.ANABOLICSYNTHESIS)  # Ultralisk speed
+Tech(UpgradeId.CHITINOUSPLATING)  # Ultralisk armor
+Tech(UpgradeId.ANABOLICSYNTHESIS)  # Ultralisk speed
 ```
 
 ## Extractor Trick (at 14 supply)
@@ -51,14 +51,14 @@ ActTech(UpgradeId.ANABOLICSYNTHESIS)  # Ultralisk speed
 ```py
 extractor_trick = SequentialList(
     Step(
-        RequiredSupply(14),
-        StepBuildGas(1),
-        skip=RequiredUnitExists(
+        Supply(14),
+        BuildGas(1),
+        skip=UnitExists(
             UnitTypeId.EXTRACTOR, include_killed=True, include_pending=True
         ),
     ),
     Step(
-        RequiredUnitExists(
+        UnitExists(
             UnitTypeId.EXTRACTOR,
             1,
             include_pending=True,
@@ -68,9 +68,9 @@ extractor_trick = SequentialList(
     ),
     # SequentialList will take care of making sure the drone was made
     Step(
-        RequiredUnitExists(UnitTypeId.EXTRACTOR),
+        UnitExists(UnitTypeId.EXTRACTOR),
         CancelBuilding(UnitTypeId.EXTRACTOR, to_count=0),
-        skip=RequiredUnitExists(
+        skip=UnitExists(
             UnitTypeId.EXTRACTOR,
             1,
             include_killed=True,
@@ -86,15 +86,15 @@ Example usage:
 opening = SequentialList(
     Step(None, ZergUnit(UnitTypeId.DRONE, to_count=14, only_once=True)),
     Step(
-        RequiredSupply(14),
+        Supply(14),
         extractor_trick,
-        skip=RequiredUnitExists(
+        skip=UnitExists(
             UnitTypeId.EXTRACTOR,
             1,
             include_killed=True,
             include_not_ready=False,
         ),
     ),
-    ActExpand(2),
+    Expand(2),
 )
 ```
