@@ -9,24 +9,24 @@ Build orders reserve resources by the order of their execution. Upgrade acts alw
 Following will work just fine for example:
 
 ```py
-BuildOrder([
+BuildOrder(
     AutoPylon(),
     ProtossUnit(UnitTypeId.PROBE, 50),
     GridBuilding(UnitTypeId.GATEWAY, 2, priority=True),
     GridBuilding(UnitTypeId.CYBERNETICSCORE, 1, priority=True),
-    ActExpand(2),
-    StepBuildGas(2),
+    Expand(2),
+    BuildGas(2),
     GridBuilding(UnitTypeId.ROBOTICSFACILITY, 1),
     ProtossUnit(UnitTypeId.IMMORTAL, priority=True),
     ProtossUnit(UnitTypeId.ZEALOT),
-])
+)
 ```
 
 The bot would expand when it has enough money to do so, but in case the expansion site is blocked by an enemy worker, the build order would still continue to make probes, immortals and zealots.
 
 ## Vespene mining
 
-`StepBuildGas` is the same for all races for building vespene gas gathering buildings.
+`BuildGas` is the same for all races for building vespene gas gathering buildings.
 
 `PlanDistributeWorkers` automatically manages balance for workers between minerals and vespene. You can change the minimum and maximum vespene gas workers by changing the `.min_gas` and `.max_gas` properties.
 
@@ -37,7 +37,7 @@ The bot would expand when it has enough money to do so, but in case the expansio
 It is critically important to prevent new buildings from being built when using `CancelBuilding` or it might otherwise cause an endless cycle of building and instantly canceling buildings. For example:
 
 ```py
-Step(lambda k: not k.rush_detected, ActExpand(2))
+Step(lambda k: not k.rush_detected, Expand(2))
 Step(lambda k: k.rush_detected, CancelBuilding(UnitTypeId.COMMANDCENTER))
 ```
 
