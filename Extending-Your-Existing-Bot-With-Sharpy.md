@@ -28,7 +28,7 @@ class AwesomeBot(KnowledgeBot)
         super().__init__("Awesome Bot")
 
     async def create_plan(self) -> BuildOrder:
-        return BuildOrder([AwesomeAct()])
+        return BuildOrder(AwesomeAct())
 ```
 
 For the code inside the new `AwesomeAct` find & replace `self` with "self.ai" and your bot should be ready to use all the features in sharpy.

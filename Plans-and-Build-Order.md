@@ -43,7 +43,7 @@ SequentialList(
     # Armor
     Step(UnitReady(UnitTypeId.FORGE, 1),
          Tech(UpgradeId.PROTOSSGROUNDARMORSLEVEL1)),
-])
+)
 ```
 
 In this example, forge upgrades weapons, unless there are 2 forge or 1 forge, +1 weapons and without twilight council.

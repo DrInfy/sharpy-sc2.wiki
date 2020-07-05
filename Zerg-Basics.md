@@ -13,10 +13,10 @@ Use `CounterTerranTie` as buildorder wrapper to prevent Terran bots from flying 
 
 ```py
 final_build_order = CounterTerranTie([build_order])
-plan = BuildOrder([
+plan = BuildOrder(
     CounterTerranTie([build_order])
     tactics
-])
+)
 ```
 
 ## Common Upgrades

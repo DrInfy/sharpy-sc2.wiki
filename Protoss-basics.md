@@ -23,5 +23,5 @@ DoubleAdeptScout()
 ```py
 async def create_plan(self) -> BuildOrder:
     self.knowledge.building_solver.wall_type = WallType.ProtossMainZerg
-    return BuildOrder([ ... ]) 
+    return BuildOrder( ... ) 
 ```

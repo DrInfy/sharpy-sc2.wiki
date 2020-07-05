@@ -28,7 +28,7 @@ The bot would expand when it has enough money to do so, but in case the expansio
 
 `BuildGas` is the same for all races for building vespene gas gathering buildings.
 
-`PlanDistributeWorkers` automatically manages balance for workers between minerals and vespene. You can change the minimum and maximum vespene gas workers by changing the `.min_gas` and `.max_gas` properties.
+`DistributeWorkers` automatically manages balance for workers between minerals and vespene. You can change the minimum and maximum vespene gas workers by changing the `.min_gas` and `.max_gas` properties.
 
 ## Building / Expansion Canceling
 
