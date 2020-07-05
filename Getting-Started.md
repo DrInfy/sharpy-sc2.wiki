@@ -1,3 +1,5 @@
+[The Sharpy starter kit](https://github.com/DrInfy/sharpy-starter-bot) is a great place to start making a sharpy bot.
+
 Refer to the [dummy bots](https://github.com/DrInfy/sharpy-sc2/tree/develop/dummies) for examples on how to do things.
 
 Specifically [macro_stalkers.py](https://github.com/DrInfy/sharpy-sc2/blob/develop/dummies/protoss/macro_stalkers.py) is a good start.
