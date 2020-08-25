@@ -2,11 +2,11 @@
 `GroupCombatManager` handles how units micro during combat. Combat micro is managed in the following 5 phases:
 
 ***
-### Base implementation, that could be modified and adjusted by the user,
+### Base implementation, that could be modified and adjusted by the user:
 
-* unit type inside a group and unit micro: [generic_micro.py ](https://github.com/DrInfy/sharpy-sc2/blob/develop/sharpy/managers/combat2/generic_micro.py )
+* `Unit type` inside a `group` and `unit micro`: [generic_micro.py ](https://github.com/DrInfy/sharpy-sc2/blob/develop/sharpy/managers/combat2/generic_micro.py )
 
-* for group handling: [default_micro_methods.py#L30](https://github.com/DrInfy/sharpy-sc2/blob/5707ab55460ccfc7e872f73fb42bf5d5118668c7/sharpy/managers/combat2/default_micro_methods.py#L30)
+* `Group handling`: [default_micro_methods.py#L30](https://github.com/DrInfy/sharpy-sc2/blob/5707ab55460ccfc7e872f73fb42bf5d5118668c7/sharpy/managers/combat2/default_micro_methods.py#L30)
 
 
 ***
