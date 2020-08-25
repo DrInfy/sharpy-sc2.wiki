@@ -11,6 +11,11 @@ self.combat.add_unit(unit)
 
 # Order the units in combat manager to do something.
 self.combat.execute(self.knowledge.gather_point, MoveType.Assault)
+# Base implementation, that could be modified and adjusted by the user,
+# unit type inside a group and unit micro:
+# https://github.com/DrInfy/sharpy-sc2/blob/develop/sharpy/managers/combat2/generic_micro.py 
+# Base implementation for group handling that could be modified as well:
+# https://github.com/DrInfy/sharpy-sc2/blob/5707ab55460ccfc7e872f73fb42bf5d5118668c7/sharpy/managers/combat2/default_micro_methods.py#L30
 # Unit list in combat manager is automatically cleared.
 ```
 
