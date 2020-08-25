@@ -35,7 +35,7 @@ builds: Dict[str, Callable[[], BuildOrder]] = {
 class BuildSelector(ManagerBase):
     def __init__(self, build_name: str):
         self.dynamic = build_name == "default"
-        if self.dynamic:
+        if self.dynamic: # self.dynamic is not part of Sharpy's API, it is a Boolean parameter that we created for this solution
             assert build_name in builds.keys()
             self.response = build_name
         else:
