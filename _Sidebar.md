@@ -10,6 +10,12 @@
 * [Other Managers](Other-Managers)
 * [Running Games](Running-Games)
 
+### Migration Guides
+* Converting Sharpy bot from before 2.0 version
+* Converting Sharpy KnowledgeBot to SkeletonBot
+* Converting Python bot to minimal Sharpy bot
+* [Extending Your Existing Bot With Sharpy](Extending-Your-Existing-Bot-With-Sharpy)
+
 ### Strategies
 
 * [Basic Strategies](Basic-Strategies)
@@ -21,7 +27,6 @@
 ### Advanced
 
 * Packaging For Ladders
-* [Extending Your Existing Bot With Sharpy](Extending-Your-Existing-Bot-With-Sharpy)
 * Extending Sharpy
     * [Managers](Extending-Managers)
     * Requirements
