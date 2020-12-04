@@ -13,8 +13,8 @@
 ### Migration Guides
 * Converting Sharpy bot from before 2.0 version
 * Converting Sharpy KnowledgeBot to SkeletonBot
-* Converting Python bot to minimal Sharpy bot
-* [Extending Your Existing Bot With Sharpy](Extending-Your-Existing-Bot-With-Sharpy)
+* [Converting Python bot to minimal Sharpy bot](Converting-Python-bot-to-minimal-Sharpy-bot)
+* [OLD: Extending Your Existing Bot With Sharpy](Extending-Your-Existing-Bot-With-Sharpy)
 
 ### Strategies
 
