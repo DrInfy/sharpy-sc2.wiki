@@ -11,7 +11,7 @@
 * [Running Games](Running-Games)
 
 ### Migration Guides
-* Converting Sharpy bot from before 2.0 version
+* [Converting Sharpy bot from before 2.0 version](https://github.com/DrInfy/sharpy-sc2/wiki/Converting-Sharpy-bot-from-before-2.0-version)
 * Converting Sharpy KnowledgeBot to SkeletonBot
 * [Converting Python bot to minimal Sharpy bot](Converting-Python-bot-to-minimal-Sharpy-bot)
 * [OLD: Extending Your Existing Bot With Sharpy](Extending-Your-Existing-Bot-With-Sharpy)
