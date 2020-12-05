@@ -9,10 +9,6 @@ Here's how to enable debugging. `general.debug` is the master flag that turns of
 debug = yes
 
 [debug]
-# List of managers that have on screen debug enabled
-ComponentName = yes
-
-[debug]
 # List of components that have on screen debug enabled
 ComponentName = yes
 
