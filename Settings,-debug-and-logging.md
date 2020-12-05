@@ -11,8 +11,10 @@ debug = yes
 [debug]
 # List of components that have on screen debug enabled
 ComponentName = yes
+ComponentNoDebug = no
 
 [debug_log]
 # List of components that should be printed into debug log. If the tag is missing, default is yes/true.
 ComponentName = yes
+ComponentNoLog = no
 ```
