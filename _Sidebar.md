@@ -3,6 +3,7 @@
 ### Main Concepts
 
 * [Plans and Build Order](Plans-and-Build-Order)
+* [Settings, debug and logging](Settings,-debug-and-logging)
 * [Structure and Life Cycle](Structure-and-Life-Cycle)
 * [Unit Roles](Unit-Roles)
 * [Unit Cache](Unit-Cache)
