@@ -2,6 +2,7 @@ The big difference between `KnowledgeBot` before 2.0 version and after 2.0 versi
 
 - Managers like `self.zone_manager` and `self.roles` are in `KnowledgeBot` instead of `Knowledge`.
 - `Knowledge` no longer contains `self.known_enemy_units` and you should instead use the similar functionality in `BotAI` instead: [python-sc2 instructions](https://burnysc2.github.io/python-sc2/docs/text_files/introduction.html#available-information-in-the-game)
+- Prefiltered properties like `.enemy_townhalls` and `.known_enemy_workers` no longer exist in `Knowledge` and are instead available in `IUnitCache`.
 - `RequireCustom` now takes in the `SkeletonBot` class instead of `Knowledge`. This is in line with the change to keep the manager home in the bot instead.
 - `Component` classes (basically almost everything in sharpy) no longer contain direct links to every single manager in Sharpy. Instead you should request managers for the current component with `self.get_required_manager(ManagerType)` instead.
 - In order to reduce the forced bloat from sharpy, some of the managers have been removed from the default `KnowledgeBot`: `ChatManager` and `BuildDetector`. You can add them back by overriding `configure_managers` method in `KnowledgeBot`
