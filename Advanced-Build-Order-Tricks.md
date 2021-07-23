@@ -75,7 +75,7 @@ class MyBot(KnowledgeBot):
         
     async def create_plan(self) -> BuildOrder:
         builds = []
-        for key, build_order_call in early_builds:
+        for key, build_order_call in early_builds.items():
             builds.append(
                 Step(None, build_order_call(), 
                     skip_until=lambda k, key=key: self.build_selector.response == key
