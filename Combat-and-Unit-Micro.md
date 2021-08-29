@@ -27,3 +27,31 @@ self.combat.execute(self.knowledge.gather_point, MoveType.Assault)
 ```
 
 Combat manager attempts to group units and first tries to combine groups of units together and then move units by their types and finally micro the units individually based on their micro type.
+
+# Overriding group management and regrouping
+Managing and grouping units is a critical process in how your micro works and it gives your bot a lot of personality on how it fights. There is a decent group management code in sharpy by default, but bot authors using sharpy should eventually write their own that matches the scenarios they want their bot to work best with.
+
+A super aggressive bot might want to stream all of their units to enemy base as fast as they are out. Another bot might have a timing attack build that is reliant on colossus being with the army. For handle group method to work correctly, each group must assigned a command within the combat manager. Available commands are:
+
+```py
+combat.move_to(group, position_to_move, move_type)
+combat.attack_to(group, position_to_attack, move_type)
+combat.regroup(group, position)
+```
+
+## Example handle groups override
+
+```py
+def handle_groups_method(combat: "GroupCombatManager", target: Point2, move_type=MoveType.Assault):
+    for group in combat.own_groups:
+        if move_type == MoveType.PanicRetreat:
+            combat.move_to(group, target, move_type)
+        else:
+            combat.attack_to(group, target, move_type)
+
+class ProtossBot(KnowledgeBot):
+    def configure_managers(self) -> Optional[List[ManagerBase]]:
+        self.combat.default_rules.regroup_percentage = 0.75
+        self.combat.default_rules.own_group_threshold = 9
+        self.combat.default_rules.handle_groups_func = handle_groups_method
+```
