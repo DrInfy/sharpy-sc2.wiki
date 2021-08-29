@@ -31,7 +31,7 @@ Combat manager attempts to group units and first tries to combine groups of unit
 # Overriding group management and regrouping
 Managing and grouping units is a critical process in how your micro works and it gives your bot a lot of personality on how it fights. There is a decent group management code in sharpy by default, but bot authors using sharpy should eventually write their own that matches the scenarios they want their bot to work best with.
 
-A super aggressive bot might want to stream all of their units to enemy base as fast as they are out. Another bot might have a timing attack build that is reliant on colossus being with the army. For handle group method to work correctly, each group must assigned a command within the combat manager. Available commands are:
+A super aggressive bot might want to stream all of their units to enemy base as fast as they are out. Another bot might have a timing attack build that is reliant on colossus being with the army. For handle group method to work correctly, each group must be assigned a command within the combat manager. Available commands are:
 
 ```py
 combat.move_to(group, position_to_move, move_type)
