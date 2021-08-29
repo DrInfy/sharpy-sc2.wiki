@@ -1,5 +1,3 @@
-# Packaging For Ladders
-
 Dummy bots can be easily packaged to publish folder as distributable bots with `python dummy_ladder_zip`.
 
 Your own bot probably isn't structured in similar way as the dummy bots are and you should create your own publish python file. There is an working example in [Sharpy Starter Kit](https://github.com/DrInfy/sharpy-starter-bot/blob/master/ladder_zip.py). The ladder_zip.py packages the bot as a single zip file in your `publish` folder.
