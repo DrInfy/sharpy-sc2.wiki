@@ -51,7 +51,11 @@ def handle_groups_method(combat: "GroupCombatManager", target: Point2, move_type
 
 class ProtossBot(KnowledgeBot):
     def configure_managers(self) -> Optional[List[ManagerBase]]:
+        # When using default regrouping method, this is used to indicate how spread out the units can be
+        # Percentage 0 - 1 on how many of the attacking units should actually be together when attacking
         self.combat.default_rules.regroup_percentage = 0.75
+        # How much distance must be between units to consider them to be in different groups
         self.combat.default_rules.own_group_threshold = 9
+        # This overrides the default unit regrouping
         self.combat.default_rules.handle_groups_func = handle_groups_method
 ```
