@@ -1,5 +1,7 @@
-Dummy bots can be easily packaged to publish folder as distributable bots with `python dummy_ladder_zip`.
+## Dummy bots
+Dummy bots can be easily packaged to publish folder as distributable bots with `python dummy_ladder_zip`. If you want to change their difficulty, you can control their difficulty by adjusting the game_step in config.ini in the sharpy repo root and publish a version with that game_step. Dummy speed mining gets disabled when game_step is higher than 5.
 
+## Your custom bots
 Your own bot probably isn't structured in similar way as the dummy bots are and you should create your own publish python file. There is an working example in [Sharpy Starter Kit](https://github.com/DrInfy/sharpy-starter-bot/blob/master/ladder_zip.py). The ladder_zip.py packages the bot as a single zip file in your `publish` folder.
 
 The published bot should have following structure:
