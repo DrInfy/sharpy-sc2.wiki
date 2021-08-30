@@ -47,3 +47,13 @@ SequentialList(
 ```
 
 In this example, forge upgrades weapons, unless there are 2 forge or 1 forge, +1 weapons and without twilight council.
+
+## IfElse
+`IfElse` is a simpler option to `Step` when a binary decision is required.
+```py
+# Start gathering resources for warp prism when second immortal is almost ready, otherwise do nothing
+IfElse(UnitReady(UnitTypeId.IMMORTAL, 1.9), ProtossUnit(UnitTypeId.WARPPRISM, 1, priority=True))
+
+# Build 5 stalkers vs protoss, otherwise build 2
+IfElse(lambda ai: ai.enemy_race == Race.Protoss, ProtossUnit(UnitTypeId.STALKER, 5), ProtossUnit(UnitTypeId.STALKER, 2))
+```
