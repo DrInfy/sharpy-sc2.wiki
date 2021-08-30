@@ -26,6 +26,8 @@ class AutoDistributeBalance(DistributeWorkers):
             self.max_gas = None
 ```
 
+Completely new acts need to override `__init__`, `execute` and you might also want override `start` for any real initialization logic with the game data and managers initialized.
+
 ```py
 class ExampleAct(ActBase):
     previous_units_manager: IPreviousUnitsManager
