@@ -30,8 +30,8 @@
 * [Packaging For Ladders](Packaging-For-Ladders)
 * Extending Sharpy
     * [Managers](Extending-Managers)
-    * Requirements
-    * Plans
+    * [Requirements](Extending-Requirements)
+    * [Plans](Extending-Plans)
     * [Micro](Extending-Micro)
 * [Advanced Build Order tricks](Advanced-Build-Order-tricks)
 * Machine Learning With Sharpy
