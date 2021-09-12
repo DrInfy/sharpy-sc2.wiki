@@ -1,6 +1,4 @@
-`UnitRoleManager` handles roles for units. Units are assigned roles to remember what they were doing in previous frames. Role manager has specified number of prebuilt role types, but can be extended to as many roles as you need.
-
-`UnitRoleManager` is required manager that manages unit roles within sharpy. All friendly workers and combat units have a single role in Sharpy at all times. In order to see role contribution during game, set debug for `UnitRoleManager` to `True`.
+`UnitRoleManager` handles roles for units. Units are assigned roles to remember what they were doing in previous frames. Role manager has specified number of prebuilt role types, but can be extended to as many roles as you need. `UnitRoleManager` is required manager in most acts and functions that manages unit roles within sharpy. All friendly workers and combat units have a single role in Sharpy at all times. In order to see role contribution during game, set debug for `UnitRoleManager` to `True`.
 
 ## Roles
 
