@@ -8,12 +8,12 @@
 * [Unit Roles](Unit-Roles)
 * [Unit Cache](Unit-Cache)
 * [Combat and Unit Micro](Combat-and-Unit-Micro)
-* [Other Managers](Other-Managers)
 * [Running Games](Running-Games)
 
 ### Managers
 * [Role Manager](Role-Manager)
 * [Pathing manager](Pathing-Manager)
+* [Other Managers](Other-Managers)
 
 ### Migration Guides
 * [Converting Sharpy bot from before 2.0 version](Converting-Sharpy-bot-from-before-2.0-version)
