@@ -11,6 +11,10 @@
 * [Other Managers](Other-Managers)
 * [Running Games](Running-Games)
 
+### Managers
+* [Role Manager](Role-Manager)
+* [Pathing manager](Pathing-Manager)
+
 ### Migration Guides
 * [Converting Sharpy bot from before 2.0 version](Converting-Sharpy-bot-from-before-2.0-version)
 * [Converting Sharpy KnowledgeBot to SkeletonBot](Converting-Sharpy-KnowledgeBot-to-SkeletonBot)
