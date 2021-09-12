@@ -12,7 +12,7 @@
 ### Managers
 * [Role Manager](Role-Manager)
 * [Combat manager and Unit Micro](Combat-and-Unit-Micro)
-* [Pathing manager](Pathing-Manager)
+* [Pathing manager (TODO)](Pathing-Manager)
 * [Other Managers](Other-Managers)
 
 ### Migration Guides
