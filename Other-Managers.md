@@ -8,9 +8,6 @@ Unit cache
 ### action_handler
 Handles and allows preventing duplicate actions especially when using real time.
 
-### pathing_manager
-Influence map and pathing manager
-
 ### zone_manager
 Handles zone data and updates. Zones are areas where a townhall can be built and resources can be gathered.
 
@@ -40,9 +37,6 @@ Keeps track of what units have been killed during the game.
 
 ### game_analyzer
 Analyzes the state of game and tries to guess which side has advantage.
-
-### combat_manager
-Combat management and micro.
 
 ### chat_manager
 Functions to make chatting easier during the game. Easy usage is to use a key and use a function or lambda to generate text message
