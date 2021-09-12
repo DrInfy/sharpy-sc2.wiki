@@ -26,9 +26,6 @@ Solves optimal building positions.
 ### income_calculator
 Keeps track of our income and attempts to estimate enemy income.
 
-### roles
-Handles roles for units. Units are assigned roles to remember what they were doing in previous frames. Role manager has specified number of prebuilt role types, but can be extended to as many roles as you need.
-
 ### build_detector
 Attempts to guess enemy build. If your bot detects a build, you can use step with a condition to formulate a counter.
 ```py
