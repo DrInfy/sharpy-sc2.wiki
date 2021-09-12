@@ -7,11 +7,11 @@
 * [Structure and Life Cycle](Structure-and-Life-Cycle)
 * [Unit Roles](Unit-Roles)
 * [Unit Cache](Unit-Cache)
-* [Combat and Unit Micro](Combat-and-Unit-Micro)
 * [Running Games](Running-Games)
 
 ### Managers
 * [Role Manager](Role-Manager)
+* [Combat manager and Unit Micro](Combat-and-Unit-Micro)
 * [Pathing manager](Pathing-Manager)
 * [Other Managers](Other-Managers)
 
